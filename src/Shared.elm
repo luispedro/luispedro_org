@@ -179,7 +179,7 @@ navigation =
             ,("/publications", "Publications")
             ,("/teaching", "Teaching")
             ,("/talks", "Slides from talks")
-            ,("https://metarabbit.wordpress.com/", "Metarabbit")
+            ,("https://luispedro.substack.com/", "Blog (Substack)")
             ,("/biography", "Short Biography")
             ,("/erdos-bacon", "My Erdős-Bacon Number")
             ]

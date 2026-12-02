@@ -110,7 +110,7 @@ whereToGo =
         , Html.p [] [link "/publications" "Publications", Html.text " and my ", link "/resume" "CV"]
         , Html.p [] [link "/talks" "Slides from talks", Html.text " and ", link "/travel" "upcoming travels"]
         , Html.p [] [link "/software/" "Software", Html.text " — mahotas, jug, SemiBin, NGLess, and more"]
-        , Html.p [] [link "https://metarabbit.wordpress.com/" "Metarabbit", Html.text ", my blog"]
+        , Html.p [] [link "https://luispedro.substack.com/" "Substack", Html.text ", my blog"]
         , Html.p [] [link "https://big-data-biology.org/" "Big Data Biology Lab", Html.text ", my research group"]
         , Html.p [] [link "/contact" "Contact"]
         , Html.p []

@@ -26,6 +26,6 @@ unused. Here are some of the places where you can find me on the web:
 -   [IMDB](https://www.imdb.com/name/nm5460142/)
 -   [Stack Overflow](https://stackoverflow.com/users/248279/luispedro)
 -   [LinkedIn](https://www.linkedin.com/in/luispedrocoelho)
--   [Metarabbit](https://metarabbit.wordpress.com), my research blog
+-   [Metarabbit](https://metarabbit.wordpress.com), my older research blog (archive)
 -   [my older blog](https://www.mutualinformation.org)
 -   [Kiva](https://www.kiva.org/) [lender page](https://www.kiva.org/lender/luispedro).  Also, I started a [CMU Kiva team](https://www.kiva.org/community/viewTeam?team_id=414)
