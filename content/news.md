@@ -67,7 +67,7 @@ categories: about-me
 
 **Apr 15-18** I was at the [Pakistan Society for Microbiology Conference](https://qau.edu.pk/events/15th-biennial-conference-organized-by-the-pakistan-society-for-microbiology/).
 
-**Apr 15** [argNorm published at Bioinformatics](https://doi.org/10.1093/bioinformatics/btaf173)
+**Apr 15** [argNorm published in Bioinformatics](https://doi.org/10.1093/bioinformatics/btaf173)
 
 ## 2024
 
@@ -75,19 +75,19 @@ categories: about-me
 - Dec 10 @ 9.30am UTC ([find your local time](https://everytimezone.com/s/af68ee61)): [Register now](https://qut.zoom.us/meeting/register/tZYpduitqjwtGdZydsw8CieA_UNn_5oDeaLB)
 - Dec 12 @ 9.30pm UTC ([find your local time](https://everytimezone.com/s/d4dac6a1)): [Register now](https://qut.zoom.us/meeting/register/tZwof-mrpzMvHNe7ljcCtSidpzoxkZMGjO2E)
 
-**Nov 11-15** I co-taught a 1 week course on state-of-the-art bioinformatic approaches to analyze metagenomic data. Click [here](https://www.physalia-courses.org/courses-workshops/environmental-metagenomics/) to learn more and register.
+**Nov 11-15** I co-taught a 1-week course on state-of-the-art bioinformatic approaches to analyze metagenomic data. See the [course page](https://www.physalia-courses.org/courses-workshops/environmental-metagenomics/).
 
-**Nov  3-6** I will be in Sydney. On the 4th, I will present at the [Symposium on Bioinformatics Excellence and Innovation](https://www.abacbs.org/conference2024/home) which is part of the ABACBS conference.
+**Nov  3-6** I was in Sydney. On the 4th, I presented at the [Symposium on Bioinformatics Excellence and Innovation](https://www.abacbs.org/conference2024/home) which is part of the ABACBS conference.
 
-**Oct 14-24** I will be in Shanghai
+**Oct 14-24** I was in Shanghai
 
 **Oct 15** Our paper [Quest for Orthologs in the Era of Biodiversity Genomics](https://doi.org/10.1093/gbe/evae224) is published in *Genome Biology and Evolution*.
 
-**Sep 24** I will be presenting online at [APBioNet](https://www.apbionet.org/news/finding-antimicrobial-peptides-in-the-global-microbiome-using-machine-learning/) on using machine learning to find antimicrobial peptides in the global microbiome. The talk will be on September 24, 2024 at 5am UTC (1pm SGT). [Learn more and register](https://apbtalks.apbionet.org/event/finding-antimicrobial-peptides-in-the-global-microbiome-using-machine-learning/)
+**Sep 24** I presented online at [APBioNet](https://www.apbionet.org/news/finding-antimicrobial-peptides-in-the-global-microbiome-using-machine-learning/) on using machine learning to find antimicrobial peptides in the global microbiome. The talk was on September 24, 2024 at 5am UTC (1pm SGT) ([event page](https://apbtalks.apbionet.org/event/finding-antimicrobial-peptides-in-the-global-microbiome-using-machine-learning/)).
 
 **Aug 31** Our paper [A catalog of small proteins from the global microbiome](https://doi.org/10.1038/s41467-024-51894-6) is published in *Nature Communications*.
 
-**Aug 18-23** I was in Cape Town, South Africa for [ISME19](https://isme19.isme-microbes.org/). I will present at the [Night of the Microbes event](https://www.sun.ac.za/english/Lists/Events/DispForm.aspx?ID=5882&RootFolder=%2Fenglish%2FLists%2FEvents&Source=http%3A%2F%2Fwww%2Esun%2Eac%2Eza%2Fenglish%2FPages%2Fdefault%2Easpx%3Ftid%3D23).
+**Aug 18-23** I was in Cape Town, South Africa for [ISME19](https://isme19.isme-microbes.org/). I presented at the [Night of the Microbes event](https://www.sun.ac.za/english/Lists/Events/DispForm.aspx?ID=5882&RootFolder=%2Fenglish%2FLists%2FEvents&Source=http%3A%2F%2Fwww%2Esun%2Eac%2Eza%2Fenglish%2FPages%2Fdefault%2Easpx%3Ftid%3D23).
 
 **July 19-22**: I was in San Francisco
 
@@ -158,7 +158,7 @@ categories: about-me
 
 ## 2020
 
-**Jan 6-7** I was in Gotenburg, Sweden for the first meeting of the
+**Jan 6-7** I was in Gothenburg, Sweden for the first meeting of the
 [EMBARK project](https://antimicrobialresistance.eu/)
 
 ## 2019
@@ -196,12 +196,7 @@ School \"Machine Learning applied to Systems
 Biology\"](http://www.sib.swiss/training/upcoming-training-events/2017-11-autumn-school).
 I also visited the University of Bern and presented my scientific work.
 
-**Oct 24-26 2017** I was in Copenhagen teaching people how to use
-[ngless](https://www.big-data-biology.org/software/ngless/) at the [Microbiome data interpretation
-workshop](https://www.eventbrite.com/e/workshop-microbiome-data-interpretation-tickets-34791984763)
-(slides no longer
-online)
-and giving a scientific talk on my work.
+**Oct 24-26 2017** I was in Copenhagen teaching people how to use [ngless](https://www.big-data-biology.org/software/ngless/) at the [Microbiome data interpretation workshop](https://www.eventbrite.com/e/workshop-microbiome-data-interpretation-tickets-34791984763) and giving a scientific talk on my work (slides no longer online).
 
 **Sept 12-13 2017** I was in Delft for a [workshop on
 data-driven cell factory and community
@@ -212,7 +207,7 @@ design](https://www.eventbrite.com/e/hands-on-introduction-to-data-driven-cell-f
 [NGLess](https://www.big-data-biology.org/software/ngless/)
 
 
-**July 20 2017** I was in Lisbon on **July 20** for [LxMLS
+**July 20 2017** I was in Lisbon for [LxMLS
 2017](http://lxmls.it.pt/2017/)
 
 **July 9-13 2017** I was in Valencia for [FEMS
@@ -236,13 +231,12 @@ Microbiology of the Built
 Environment](https://microbe.net/2015/11/03/early-career-workshop-on-microbiology-of-the-built-environment/)
 in Chicago.
 
-**17 April 2016** I gave an invited keynote in Florence at [PYCON
-Sette](https://www.pycon.it/en/)
+**17 April 2016** I gave an invited keynote in Florence at [PyCon Sette](https://www.pycon.it/en/)
 
 **7 March 2016** I am now an Associate Editor of the [Journal of Open
 Research Software](https://openresearchsoftware.metajnl.com/)
 
-**21-26 February 2016** I was New Orleans for the [2016 Ocean Sciences
+**21-26 February 2016** I was in New Orleans for the [2016 Ocean Sciences
 Meeting](https://osm.agu.org/2016/). I presented a poster on our
 [metagenomics
 work](https://agu.confex.com/agu/os16/meetingapp.cgi/Paper/89657) and
@@ -288,8 +282,7 @@ EMBL](https://www.embl.de/training/events/2014/SWC14-01/index.html).
 **October 22 2014** [O\'Reilly webcast on Penalised Regression in
 Python](https://www.oreilly.com/pub/e/3117)
 
-**September 2014** Keynote talk in [Python San
-Sebastien](https://pyss.org/) \[[Online
+**September 2014** Keynote talk in [Python San Sebastián](https://pyss.org/) \[[Online
 talk](/files/talks/2014/09-pyss/pyss14.html)\]
 
 **September 2014** Speaking at
@@ -324,7 +317,7 @@ human gut resistome and the forces that shape it* in Bioessays (2014).
 
 **December 2013** New publication: Peter Liehl et al., *Host-cell
 sensors for Plasmodium activate innate immunity against liver-stage
-infection* in Nature Medicine 20, 47--53 (2014)
+infection* in Nature Medicine 20, 47–53 (2014)
 \[[DOI](https://doi.org/10.1038/nm.3424)\]
 
 **November 2013** I attended the [CFAR New York
@@ -337,7 +330,7 @@ Data Integration in the Life Sciences)
 
 **October 2013** New publication: Shinichi Sunagawa et al., *Metagenomic
 species profiling using universal phylogenetic marker genes* in Nature
-Methods 10, 1196--1199 (2013)
+Methods 10, 1196–1199 (2013)
 \[[Abstract](https://www.nature.com/nmeth/journal/v10/n12/abs/nmeth.2693.html)\]
 \[[DOI](https://dx.doi.org/10.1038/nmeth.2693)\]
 
@@ -360,8 +353,7 @@ Kangas, Armaghan Naik, Elvira Osuna-Highley, Estelle Glory-Afshar,
 Margaret Fuhrman, Ramanuja Simha, Peter B. Berget, Jonathan W. Jarvik,
 and Robert F. Murphy, *Determining the subcellular location of new
 proteins from microscope images using local features* in Bioinformatics,
-2013 \[[Advanced
-Access](https://dx.doi.org/10.1093/bioinformatics/btt392)\]
+2013 \[[Advance Access](https://dx.doi.org/10.1093/bioinformatics/btt392)\]
 
 **May 2013** I started a research blog:
 [metarabbit.wordpress.com](https://metarabbit.wordpress.com)
@@ -386,7 +378,7 @@ mahotas](/software/mahotas/) \[Update in 2013: this is now a
 [peer-reviewed journal
 paper](https://doi.org/10.5334/jors.ac)\]
 
-**September 2012** I am teaching two session of a [Programming for
+**September 2012** I taught two sessions of a [Programming for
 Scientists Course](/projects/pfs) at IMM.
 
 **May 2012** I am [writing a book](/projects/libertarian-welfare)
@@ -397,7 +389,7 @@ Musa Mhlanga\'s lab.
 
 ## 2011
 
-**November 2011** I start work as a postdoctoral researcher at [Musa
+**November 2011** I started work as a postdoctoral researcher at [Musa
 Mhlanga\'s lab](https://mhlangalab.synbio.csir.co.za/).
 
 **October 2011** I graduated from Carnegie Mellon University with a PhD

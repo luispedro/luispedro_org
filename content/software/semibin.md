@@ -8,7 +8,7 @@ A dedicated semibin page with documentation is available at
 [https://semibin.rtfd.io](https://semibin.rtfd.io). This page is just a
 summary.
 
-SemiBin is a tool for metagenomic binning with deep learning, handles both short and long reads.
+SemiBin is a tool for metagenomic binning with deep learning, which handles both short and long reads.
 
 [![BioConda Install](https://img.shields.io/conda/dn/bioconda/semibin.svg?style=flag&label=BioConda%20install)](https://anaconda.org/bioconda/semibin)
 [![Test Status](https://github.com/BigDataBiology/SemiBin/actions/workflows/semibin_test.yml/badge.svg)](https://github.com/BigDataBiology/SemiBin/actions/workflows/semibin_test.yml)

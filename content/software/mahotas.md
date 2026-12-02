@@ -21,13 +21,10 @@ in Python. It was originally designed for [bioimage
 informatics](https://en.wikipedia.org/wiki/Bioimage_informatics), but is
 useful in other areas as well.
 
-It is completely based on numpy arrays as its datatype. It has its heavy
-routines implemented in clean C++ in a way that is both very clean, type
-independent (using templates), and fast.
+It is completely based on numpy arrays as its datatype. It has its heavy routines implemented in C++ in a way that is clean, type-independent (using templates), and fast.
 
 All of the code is self contained and it has no other dependencies than
-numpy. Freeimage or [imread](/software/imread) are an optional
-dependency if you want to use the `imread` and `imsave` functions.
+numpy. Freeimage or [imread](/software/imread) are optional dependencies if you want to use the `imread` and `imsave` functions.
 
 The code is [well documented](https://mahotas.rtfd.org/) (**all** public
 functions are extensively documented) and well tested (almost 100% test
@@ -45,7 +42,7 @@ informatics](/files/talks/2013/EuBIAS/mahotas.html).
 -   convex hull computation
 -   polygon drawing
 -   feature computation: Haralick textures, local binary patterns, and
-    Zernike moment
+    Zernike moments
 -   distance transform
 -   freeimage & imread interface
 -   \...

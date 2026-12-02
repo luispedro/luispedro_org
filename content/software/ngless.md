@@ -5,7 +5,7 @@ meta: NGLess is a domain-specific language for next-generation sequencing data p
 
 Source code: [github.com/ngless-toolkit/ngless](https://github.com/ngless-toolkit/ngless).
 
-Ngless is a domain-specific language for NGS (next-generation sequencing
+NGLess is a domain-specific language for NGS (next-generation sequencing
 data) processing.
 
 # Example

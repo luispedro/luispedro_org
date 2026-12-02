@@ -1,5 +1,5 @@
 ---
-title: Resumé
+title: Résumé
 categories: about-me
 meta: Resume of Luis Pedro Coelho — education, positions, publications, software and awards. A long-form CV is also available as a PDF
 ---
@@ -87,11 +87,10 @@ Lisbon, with [Musa Mhlanga](http://mhlangalab.synbio.csir.co.za/).
     Thea Van Rossum, Sofia K. Forslund, Supriya Khedkar, Oleksandr M.
     Maistrenko, Shaojun Pan, Longhao Jia, Pamela Ferretti, Shinichi Sunagawa,
     Xing-Ming Zhao, Henrik Bjørn Nielsen, Jaime Huerta-Cepas⁺, Peer Bork⁺
-    [Towards the biogeography of prokaryotic genes
-    ](https://doi.org/10.1038/s41586-021-04233-4) in _Nature_ (2022) [[Open
+    [Towards the biogeography of prokaryotic genes](https://doi.org/10.1038/s41586-021-04233-4) in _Nature_ (2022) [[Open
     Access version](https://europepmc.org/article/med/34912116)].
 4.  Shaojun Pan, Chengkai Zhu, Xing-Ming Zhao⁺, and **Luis Pedro
-    Coelho** ⁺ [A deep siamese neural network improves metagenome-assembled
+    Coelho**⁺ [A deep siamese neural network improves metagenome-assembled
     genomes in microbiome datasets across different
     environments](https://doi.org/10.1038/s41467-022-29843-y) in _Nature
     Communications_ (2022).
@@ -108,7 +107,7 @@ Lisbon, with [Musa Mhlanga](http://mhlangalab.synbio.csir.co.za/).
     diet](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0450-3)
     in _Microbiome_ (2018)
     \[[DOI](https://doi.org/10.1186/s40168-018-0450-3)\]
-7.  Shinichi Sunagawa,\* **Luis Pedro Coelho**\*, Samuel Chaffron\*,
+7.  Shinichi Sunagawa\*, **Luis Pedro Coelho**\*, Samuel Chaffron\*,
     Jens Roat Kultima, Karine Labadie, Guillem Salazar, Bardya
     Djahanschiri, Georg Zeller, Daniel R. Mende, Adriana Alberti,
     Francisco M. Cornejo-Castillo, Paul I. Costea, Corinne Cruaud,

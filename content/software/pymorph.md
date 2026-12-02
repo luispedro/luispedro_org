@@ -79,15 +79,14 @@ Contributions
 
 New contributions are welcome. At best, start from the
 [github](https://github.com/luispedro/pymorph/) version and either branch
-it or just email me a patch. Right now, good test bug reports are a
-needed contribution.
+it or just email me a patch. Right now, good bug reports (with test cases) are a needed contribution.
 
 History
 -------
 
 This started as the [Python Morphology
 Toolbox](http://www.mmorph.com/pymorph/). It was a very nice piece of
-software, written by Roberto A. Lutofu and Rubens C. Machado.
+software, written by Roberto A. Lotufo and Rubens C. Machado.
 Unfortunately, the code had been allowed to rot and did not work with
 the more recent [numpy](https://www.numpy.org) libraries.
 
@@ -103,7 +102,7 @@ functions*. Functions that deal with **image input/output** or **image
 display** *have been removed*. The reason is that
 [matplotlib](https://matplotlib.org/) is a much better implementation of this.
 I see no point in going through the effort of maintaining thin wrappers around
-its functionality. For plotting, use matplotlib (it also has a *imread*
+its functionality. For plotting, use matplotlib (it also has an *imread*
 function based on [PIL](https://www.pythonware.com/products/pil/)).
 
 I removed the *mm* prefix from function names. Function name prefixes
@@ -117,7 +116,7 @@ as well as all the functions that were removed. If you have code which
 depends on the old names, use this. Otherwise, I recommend you use the
 new names. I will remove `compat` for version 1.0 as I would
 like that version to be a clean one. Argument names have changed (and
-are becoming standartised across the package). These changes should only
+are becoming standardised across the package). These changes should only
 affect you if you call functions using argument name syntax
 (`f(arg=2)` instead of `f(2)`).
 

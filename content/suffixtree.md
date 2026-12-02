@@ -6,7 +6,7 @@ categories: software work
 # What are suffix trees?
 
 Suffix trees are a tree representation of a string and all its suffixes.
-Consider the string *mississippi\$* . It is convenient to make sure the
+Consider the string *mississippi\$*. It is convenient to make sure the
 string ends in a symbol not found elsewhere. The suffixes of
 *mississippi\$* are:
 
@@ -24,21 +24,21 @@ string ends in a symbol not found elsewhere. The suffixes of
 
 In tree form, this becomes:
 
-![Suffix Tree for misssissippi\$](/files/mississippi-0-no-sl.png)
+![Suffix Tree for mississippi\$](/files/mississippi-0-no-sl.png)
 
-Once given this *suffix tree* , it is easy to search for a string: one
+Once given this *suffix tree*, it is easy to search for a string: one
 just goes down the tree following the string.
 
 Most good suffix tree construction algorithms also require a *suffix
 link* at each node. A *suffix link* can be understood by taking into
 account the string leading to a node. For every node, consider this
 incoming string (not just the edge, but the whole string from the root)
-and take the *first character* to obtain a slightly shorter string. Now
+and remove the *first character* to obtain a slightly shorter string. Now
 follow it from the root and you will end up at the node corresponding to
 that node\'s suffix link. If this was confusing, maybe an illustration
 helps (suffix links as dashed arrows):
 
-![Suffix Tree for misssissippi\$ with Suffix Links](/files/mississippi-0.png)
+![Suffix Tree for mississippi\$ with Suffix Links](/files/mississippi-0.png)
 
 It is not absolutely clear what the root\'s suffix link should point to.
 A traditional solution is having it point to itself.
@@ -68,19 +68,19 @@ Children
 
 Brother
 
-:   Pointer to the next sibling or null.FatherPointer to the node\'s
-    father.
+:   Pointer to the next sibling or null.
+
+Father
+
+:   Pointer to the node\'s father.
 
 Suffix Link
 
 :   A node\'s suffix link.
 
-Note that a *father* link is **not strictly necessary** . This means
-that it possible to have (and even build) a tree without *father links*
-.
+Note that a *father* link is **not strictly necessary**. This means that it is possible to have (and even build) a tree without *father links*.
 
-Kurtz has done many interesting analysis of suffix trees and, in
-particular proposed a representation where the incoming edge is
+Kurtz has done many interesting analyses of suffix trees and, in particular, proposed a representation where the incoming edge is
 represented as a pair of integers with a different meaning:
 
 Start
@@ -110,20 +110,18 @@ work with these structures).
 ## Implementation
 
 Here you can find my implementation of suffix trees in C++. I have implemented
-both McCreight's and Weiner's algorithms. Ukkonnen\'s algorithm can be shown
-to be just a variation of McCreight\'s (see Kurtz's paper, link below), so you
-can consider that that one is implemented as well.
+both McCreight's and Weiner's algorithms. Ukkonen\'s algorithm can be shown
+to be just a variation of McCreight\'s (see Kurtz's paper, link below), so you can consider that one implemented as well.
 
-This code is used as the basis of my [dotted tree](https://github.com/luispedro/dot-link) software, but
-independent of it.
+This code is used as the basis of my [dotted tree](https://github.com/luispedro/dot-link) software, but is independent of it.
 
-It *does not support* strings with the NUL character (\'0\' in C/C++).  As
+It *does not support* strings with the NUL character (\'\\0\' in C/C++).  As
 usual, this is used as the terminal character for the string, like the dollar
 sign in the above examples.
 
 ## Bibliography
 
 1.  Stefan Kurtz. Reducing the Space Requirement of Suffix Trees.
-    Software\--Practice and Experience, 29(13), pages 1149-1171, 1999.
+    Software: Practice and Experience, 29(13), pages 1149-1171, 1999.
 2.  E.M. McCreight. A space-economical suffix tree construction
     algorithm. Journal of the ACM, 23:262-272, 1976.

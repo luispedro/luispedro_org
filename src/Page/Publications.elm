@@ -221,11 +221,10 @@ science](https://www.webofscience.com/wos/author/record/1798261):
     Thea Van Rossum, Sofia K. Forslund, Supriya Khedkar, Oleksandr M.
     Maistrenko, Shaojun Pan, Longhao Jia, Pamela Ferretti, Shinichi Sunagawa,
     Xing-Ming Zhao, Henrik Bjørn Nielsen, Jaime Huerta-Cepas⁺, Peer Bork⁺
-    [Towards the biogeography of prokaryotic genes
-    ](https://doi.org/10.1038/s41586-021-04233-4) in _Nature_ (2022) [[Open
+    [Towards the biogeography of prokaryotic genes](https://doi.org/10.1038/s41586-021-04233-4) in _Nature_ (2022) [[Open
     Access version](https://europepmc.org/article/med/34912116)].
 3.  Shaojun Pan, Chengkai Zhu, Xing-Ming Zhao⁺, and **Luis Pedro
-    Coelho** ⁺ [A deep siamese neural network improves metagenome-assembled
+    Coelho**⁺ [A deep siamese neural network improves metagenome-assembled
     genomes in microbiome datasets across different
     environments](https://doi.org/10.1038/s41467-022-29843-y) in _Nature
     Communications_ (2022).

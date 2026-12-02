@@ -1,5 +1,5 @@
 ---
-meta: Traditional subcellular classification methods do not generalize well beyond the proteins in which they were trained. Local feature based methods perform extremely well.
+meta: Traditional subcellular classification methods do not generalize well beyond the proteins on which they were trained. Local feature based methods perform extremely well.
 title: Generalisable Subcellular Location Classification
 categories: work
 ---

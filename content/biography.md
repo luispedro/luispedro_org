@@ -17,8 +17,8 @@ was hosted at Fudan University in Shanghai (2018–2023).
 Prior to becoming a group leader, Luis worked as a postdoctoral researcher in
 Peer Bork's group at the European Molecular Biology Laboratory (EMBL). He has a
 PhD from Carnegie Mellon University where he worked under the supervision of
-Prof. Bob Murphy and a MSc from Instituto Superior Técnico in Lisbon, where he
-worked with Prof Arlindo Oliveira. He works on the analysis of microbial
+Prof. Bob Murphy and an MSc from Instituto Superior Técnico in Lisbon, where he
+worked with Prof. Arlindo Oliveira. He works on the analysis of microbial
 communities in different environments, such as the [marine
 environment](https://doi.org/10.1126/science.1261359), the [human
 gut](https://doi.org/10.1002/bies.201300143) or the soil, using computational
@@ -36,9 +36,8 @@ research excellence.
 Outside academia, Luis has been involved in theatre (having produced the
 student group at IST and starred in several productions), as well as received a
 prize in a short story competition. He has taught computer usage in
-underprivileged neighbourhoods and designed Webpages for nonprofits. In Summer
-2010, he was in Mozambique, volunteering with local organisations there
-[beiraproject.org](http://beiraproject.org).
+underprivileged neighbourhoods and designed web pages for nonprofits. In Summer
+2010, he was in Mozambique, volunteering with local organisations there ([beiraproject.org](http://beiraproject.org)).
 
 Luis can be found at [luispedro.org](https://luispedro.org) and blogs at
 [luispedro.substack.com](https://luispedro.substack.com). See also his [contact

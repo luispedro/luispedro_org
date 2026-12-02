@@ -20,7 +20,7 @@ cite:
 
 ## What is it?
 
-It is a *light-weight, Python only, distributed computing framework.*
+It is a *lightweight, Python-only, distributed computing framework.*
 
 Jug allows you to write code that is broken up into tasks and run
 different tasks on different processors. You can also think of it as a

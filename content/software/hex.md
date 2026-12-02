@@ -6,7 +6,7 @@ meta: Hex is a reimplementation of TeX in Haskell, written to learn both TeX and
 
 Hex is a reimplementation of TeX in Haskell. It is not very functional yet. It
 just does macro expansion. The main goals are for me to learn TeX and Haskell
-by implementing on in the other.
+by implementing one in the other.
 
 Ideally, I will have a version of TeX that is more flexible and extensible than
 the current one (which I use because I love its output, but cannot bear its
@@ -23,7 +23,7 @@ Implements very basic Math typesetting.
 
 ### Version 0.0.4
 
-Added font capabilities (`\font` etc). Also, improve macro expansion (delimited
+Added font capabilities (`\font` etc). Also, improved macro expansion (delimited
 macros, `\if`).
 
 ### Version 0.0.3
@@ -33,7 +33,7 @@ TeX-like line breaking. Added `\input` and `\message`.
 ### Version 0.0.2
 
 Implements character codes and macro namespaces. I think we have the basic
-machinery to read input and covert it into a stream of TeX commands (except for
+machinery to read input and convert it into a stream of TeX commands (except for
 `\input`). Now, it is the backend which needs the most work.
 
 ### Version 0.0.1

@@ -1,5 +1,5 @@
 ---
-title: Software Carpentry at Cyprus Institute
+title: Software Carpentry at SESAME (Amman)
 categories: talks work
 meta: Slides from the Software Carpentry workshop at Sesame in Amman, June 2014, released as CC-BY
 ---

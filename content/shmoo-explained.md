@@ -3,12 +3,11 @@ title: Yeast Mating
 categories: work art
 ---
 
-This is an explanation of my [yeast video](/shmoo-video) . See it
+This is an explanation of my [yeast video](/shmoo-video). See it
 and then come back. Or read this before seeing it to understand.
 
 This was a small project for my Cell Biology course at CMU. The goals
-are, according to the class
-[website](https://www.andrew.cmu.edu/course/03-240/Grading.htm) :
+are, according to the class [website](https://www.andrew.cmu.edu/course/03-240/Grading.htm):
 
 > JM Cell Bio Fair is a final project (in honor of Dr. Jon Minden) for
 > the class in which groups of up to three students will construct and
@@ -17,27 +16,24 @@ are, according to the class
 > to a play or song to a computer simulation.
 
 I decided to model yeast mating. For more information, consult the
-[Wikipedia article](https://en.wikipedia.org/wiki/Mating_of_yeast) , but
+[Wikipedia article](https://en.wikipedia.org/wiki/Mating_of_yeast), but
 the gist of it is that yeast can live as either haploid (one copy of
-each chromosome) or diploid (two copies \-\-- like humans).
+each chromosome) or diploid (two copies — like humans).
 
 In the mating of yeast, two cells of different \"sexes\" (one of which
-is called *a* and the other *alpha* ) fuse to make a single cell. Note
+is called *a* and the other *alpha*) fuse to make a single cell. Note
 that the mating process does not involve reproduction. In fact, we have
 fewer cells than we started out with.
 
 Cells advertise themselves as available for mating by sending out
 pheromones. Each sex sends its own pheromones.
 
-# Stop animation video
+# Stop-motion animation video
 
 This video shows this process. Initially, there are two cells. One is an
-*alpha*, the other an *a*. They send out pheromones and listen to the
-presence of other pheromones. Once they have acquired sufficient
+*alpha*, the other an *a*. They send out pheromones and listen for the presence of other pheromones. Once they have acquired sufficient
 pheromones of the other sex to both be confident in their prediction
-that another cell is present and know where it is, it changes shape,
-into a *shmoo* shape (this is named after an [old
-cartoon](https://en.wikipedia.org/wiki/Shmoo) ).
+that another cell is present and to know where it is, each changes shape into a *shmoo* shape (this is named after an [old cartoon](https://en.wikipedia.org/wiki/Shmoo)).
 
 Once the cells have found each other, they merge into one.
 
@@ -72,14 +68,14 @@ run the simulation for me. A small python program outputs LaTeX:
 ![Arrows](/files/arrows.png)
 
 The objects in the field of vision are moved, one by one, in order (from
-top to bottom, left to right \-\-- like a book). Each object is moved in
+top to bottom, left to right — like a book). Each object is moved in
 the direction of the arrow and that arrow is crossed out. This simulates
 Brownian motion.
 
 In particular, it struck me how often this random process generated
 seemingly ordered patterns where the rice would congregate at a certain
 area of the field. Had I done this \"by hand\", I would probably not
-have allowed those effects as *not random enough* .
+have allowed those effects as *not random enough*.
 
 # Postprocessing
 
@@ -87,8 +83,8 @@ The project was done over a couple of weekends. In the end, over a
 thousand frames were collected.
 
 I had marked the frame with four green markers, for guidance. I had
-hoped to be able to crop them out, but the actions was too close to the
-bottom ones. So, I **digitally edited them out** . I wrote a Python
+hoped to be able to crop them out, but the action was too close to the
+bottom ones. So, I **digitally edited them out**. I wrote a Python
 script to remove green and transform it to white:
 
     R,G,B=0,1,2
@@ -100,15 +96,14 @@ script to remove green and transform it to white:
         ima[positions,B]=ima[positions,G]
         scipy.misc.toimage(array(ima,uint8)).save(inputfile)
 
-This leaves some artifacts which are seen in the movie, but works well
-enough for 3 lines of code. I also used ImageMagick to normalize all the
+This leaves some artifacts which are seen in the movie, but works well enough for a few lines of code. I also used ImageMagick to normalize all the
 frames before encoding the film.
 
 To use [Cortado](http://www.flumotion.net/cortado/) and to spread open
-source software, I wanted to encode to [theora](https://www.theora.org) .
+source software, I wanted to encode to [theora](https://www.theora.org).
 This was harder than I expected as the regular tools don\'t yet support
 it very well. Thus, I used a combination of
-mencoder+mplayer+theora_encoder generated the final output:
+mencoder+mplayer+theora_encoder to generate the final output:
 
     mencoder "mf://*.jpg" -fps 7 -ovc copy -o shmoo-final.avi
     mplayer -vo yuv4mpeg -nosound shmoo-final.avi
@@ -120,7 +115,7 @@ loses information, which is what one wants.
 
 # The Music
 
-The music is by [Rodrigo Leão](https://www.rodrigoleao.pt/) , a
-Portuguese composer. It is called *Rua da Atalaia* and it\'s a part of
+The music is by [Rodrigo Leão](https://www.rodrigoleao.pt/), a
+Portuguese composer. It is called *Rua da Atalaia* and it\'s part of
 the album
 [Mundo](https://www.amazon.com/Mundo-Best-Rodrigo-Leao/dp/B000MTP8CO/ref=sr_1_9/105-9613674-9933228?ie=UTF8&s=music&qid=1180036550&sr=8-9).

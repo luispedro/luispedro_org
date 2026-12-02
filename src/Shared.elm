@@ -181,7 +181,7 @@ navigation =
             ,("/talks", "Slides from talks")
             ,("https://metarabbit.wordpress.com/", "Metarabbit")
             ,("/biography", "Short Biography")
-            ,("/erdos-bacon", "My Erdös Bacon Number")
+            ,("/erdos-bacon", "My Erdős-Bacon Number")
             ]
         ,liSection "Software"
             [("https://www.big-data-biology.org/software/ngless/", "NGLess")

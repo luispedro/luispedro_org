@@ -57,8 +57,8 @@ License: MIT.
 
 ### [Jug](/software/jug)
 
-Jug is a task based framework for running embarrassingly parallel code in Python.
-You can also think of it as a light-weight python-based map-reduce environment.
+Jug is a task-based framework for running embarrassingly parallel code in Python.
+You can also think of it as a lightweight Python-based map-reduce environment.
 
 License: MIT.
 

@@ -46,7 +46,7 @@ method were used to represent a given pattern (e.g., LAMP2 was used to
 represent lysosomes). These images were then repeatedly partitioned into
 training and testing so that algorithms were learned on the training set and
 evaluated on the testing one. This is known as cross-validation and is an
-excellent way to measure of the accuracy when the task is to recognize the
+excellent way to measure the accuracy when the task is to recognize the
 given protein. However, as I showed in ([Coelho et al.,
 2013](https://dx.doi.org/10.1093/bioinformatics/btt392)) this leads to an
 over-inflated measure of performance when the real task
@@ -55,9 +55,7 @@ unknown localization. In fact, the algorithm can obtain high accuracy by learnin
 recognize artifactual information (e.g., how bright the tagging is). I adapted
 the SURF method ([Bay et al.,
 2006](https://link.springer.com/chapter/10.1007/11744023_32)) to work in the
-subcellular domain and showed that they perform significantly better in
-generalization. The image data used to validate this dataset was collected by
-myself and annotated by 3 different experts, including myself.
+subcellular domain and showed that local features perform significantly better in generalization. The image data used for this validation was collected by me and annotated by 3 different experts, including myself.
 
 Another domain where I successfully developed machine learning techniques for
 bioimage analysis is that of quantifying neutrophil extracellular traps (NETs)
@@ -118,8 +116,7 @@ parameters of the sample (measured in situ), we concluded that
 temperature is the main environmental determinant of microbial community
 composition at the surface: in particular, microbial composition can be used to
 predict temperature with very high precision (cross-validated R²: 86%) using a
-simple machine-learning based method I developed. I have used the same model in
-other context, e.g., predicting Parkinson disease from gut microbiome profiles
+simple machine-learning based method I developed. I have used the same model in other contexts, e.g., predicting Parkinson disease from gut microbiome profiles
 ([Bedarf\*, Hildebrand\* et al.,
 2017](https://doi.org/10.1186/s13073-017-0428-y)).
 
@@ -156,8 +153,7 @@ approach (a domain specific language for sequence processing) to ensure
 reproducibility of the processing pipelines. In addition to building upon the
 afore-mentioned MOCAT/MOCAT2 tools, this work incorporates ideas from a generic
 reproducible computational pipeline tool, Jug, that I have developed throughout
-the last decade as a support tool for my own projects, but which has since used
-by others as well ([Coelho, 2017](https://doi.org/10.5334/jors.161)).
+the last decade as a support tool for my own projects, but which has since been used by others as well ([Coelho, 2017](https://doi.org/10.5334/jors.161)).
 
 I also worked on validating the use of the eggnog-mapper tool on metagenomics
 data ([Huerta-Cepas et al., 2017](https://doi.org/10.1093/molbev/msx148)),

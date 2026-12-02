@@ -11,14 +11,14 @@ A dedicated page with documentation is available at
 summary.
 
 If you are using mahotas-imread in a scientific publication, please cite
-the [mahotas](/software/mahotas) paper (imread is an off-shoot and does
+the [mahotas](/software/mahotas) paper (imread is an offshoot and does
 not, currently, have its own paper):
 
 > Coelho, L.P. 2013. Mahotas: Open source software for scriptable
 > computer vision. Journal of Open Research Software 1(1):e3, DOI:
 > <https://dx.doi.org/10.5334/jors.ac>
 
-This project is a spin off of mahotas (for reasons of maintainability, I
+This project is a spin-off of mahotas (for reasons of maintainability, I
 felt it was better to not encumber mahotas with all the IO code that
 imread contains).
 

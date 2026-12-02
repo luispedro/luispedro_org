@@ -93,7 +93,7 @@ informatics](https://en.wikipedia.org/wiki/Bioimage_informatics) for
 subcellular location analysis with [Bob
 Murphy](https://murphylab.cbd.cmu.edu/).
 
-My [Erdös-Bacon number is 7](/erdos-bacon).
+My [Erdős-Bacon number is 7](/erdos-bacon).
 
 Outside of research, I made [Uncommon Ground](/uncommon-ground), a party game
 for teams where each team finds what they secretly have in common and the other
@@ -208,7 +208,7 @@ profile](https://scholar.google.com/citations?user=qTYua0cAAAAJ&hl=en))
 
 **Apr 15-18** I was at the [Pakistan Society for Microbiology Conference](https://qau.edu.pk/events/15th-biennial-conference-organized-by-the-pakistan-society-for-microbiology/).
 
-**Apr 15** [argNorm published at Bioinformatics](https://doi.org/10.1093/bioinformatics/btaf173)
+**Apr 15** [argNorm published in Bioinformatics](https://doi.org/10.1093/bioinformatics/btaf173)
 
 ## 2024
 
@@ -216,19 +216,19 @@ profile](https://scholar.google.com/citations?user=qTYua0cAAAAJ&hl=en))
 - Dec 10 @ 9.30am UTC ([find your local time](https://everytimezone.com/s/af68ee61)): [Register now](https://qut.zoom.us/meeting/register/tZYpduitqjwtGdZydsw8CieA_UNn_5oDeaLB)
 - Dec 12 @ 9.30pm UTC ([find your local time](https://everytimezone.com/s/d4dac6a1)): [Register now](https://qut.zoom.us/meeting/register/tZwof-mrpzMvHNe7ljcCtSidpzoxkZMGjO2E)
 
-**Nov 11-15** I co-taught a 1 week course on state-of-the-art bioinformatic approaches to analyze metagenomic data. Click [here](https://www.physalia-courses.org/courses-workshops/environmental-metagenomics/) to learn more and register.
+**Nov 11-15** I co-taught a 1-week course on state-of-the-art bioinformatic approaches to analyze metagenomic data. See the [course page](https://www.physalia-courses.org/courses-workshops/environmental-metagenomics/).
 
-**Nov  3-6** I will be in Sydney. On the 4th, I will present at the [Symposium on Bioinformatics Excellence and Innovation](https://www.abacbs.org/conference2024/home) which is part of the ABACBS conference.
+**Nov  3-6** I was in Sydney. On the 4th, I presented at the [Symposium on Bioinformatics Excellence and Innovation](https://www.abacbs.org/conference2024/home) which is part of the ABACBS conference.
 
-**Oct 14-24** I will be in Shanghai
+**Oct 14-24** I was in Shanghai
 
 **Oct 15** Our paper [Quest for Orthologs in the Era of Biodiversity Genomics](https://doi.org/10.1093/gbe/evae224) is published in *Genome Biology and Evolution*.
 
-**Sep 24** I will be presenting online at [APBioNet](https://www.apbionet.org/news/finding-antimicrobial-peptides-in-the-global-microbiome-using-machine-learning/) on using machine learning to find antimicrobial peptides in the global microbiome. The talk will be on September 24, 2024 at 5am UTC (1pm SGT). [Learn more and register](https://apbtalks.apbionet.org/event/finding-antimicrobial-peptides-in-the-global-microbiome-using-machine-learning/)
+**Sep 24** I presented online at [APBioNet](https://www.apbionet.org/news/finding-antimicrobial-peptides-in-the-global-microbiome-using-machine-learning/) on using machine learning to find antimicrobial peptides in the global microbiome. The talk was on September 24, 2024 at 5am UTC (1pm SGT) ([event page](https://apbtalks.apbionet.org/event/finding-antimicrobial-peptides-in-the-global-microbiome-using-machine-learning/)).
 
 **Aug 31** Our paper [A catalog of small proteins from the global microbiome](https://doi.org/10.1038/s41467-024-51894-6) is published in *Nature Communications*.
 
-**Aug 18-23** I was in Cape Town, South Africa for [ISME19](https://isme19.isme-microbes.org/). I will present at the [Night of the Microbes event](https://www.sun.ac.za/english/Lists/Events/DispForm.aspx?ID=5882&RootFolder=%2Fenglish%2FLists%2FEvents&Source=http%3A%2F%2Fwww%2Esun%2Eac%2Eza%2Fenglish%2FPages%2Fdefault%2Easpx%3Ftid%3D23).
+**Aug 18-23** I was in Cape Town, South Africa for [ISME19](https://isme19.isme-microbes.org/). I presented at the [Night of the Microbes event](https://www.sun.ac.za/english/Lists/Events/DispForm.aspx?ID=5882&RootFolder=%2Fenglish%2FLists%2FEvents&Source=http%3A%2F%2Fwww%2Esun%2Eac%2Eza%2Fenglish%2FPages%2Fdefault%2Easpx%3Ftid%3D23).
 
 **July 19-22**: I was in San Francisco
 

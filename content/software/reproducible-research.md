@@ -8,8 +8,7 @@ This is code for reproducing results in some of my published papers:
 
 1.  [Automatic Determination of NET
     Coverage](https://github.com/luispedro/Coelho2015_NetsDetermination)
-    **Luis Pedro Coelho**, Catarina Pato, Ana Friães, Ariane Neumann ,
-    Maren von Köckritz-Blickwede Mário Ramirez , João André Carriço,
+    **Luis Pedro Coelho**, Catarina Pato, Ana Friães, Ariane Neumann, Maren von Köckritz-Blickwede, Mário Ramirez, João André Carriço,
     *Automatic Determination of NET (Neutrophil Extracellular Traps)
     Coverage in Fluorescent Microscopy Images* in Bioinformatics (2015),
     \[[DOI](https://doi.org/10.1093/bioinformatics/btv156)\] \[[Request
@@ -31,6 +30,5 @@ This is code for reproducing results in some of my published papers:
     \[[online version](https://dx.doi.org/10.1109/ISBI.2009.5193098)\].
     Includes data.
 4.  [Dotted Suffix Trees](https://github.com/luispedro/dot-link) for the
-    paper *Dotted suffix trees a structure for approximate text
-    indexing* by **Luis Pedro Coelho** and Arlindo L. Oliveira, SPIRE
+    paper *Dotted suffix trees: a structure for approximate text indexing* by **Luis Pedro Coelho** and Arlindo L. Oliveira, SPIRE
     2006 \[[DOI Link](https://dx.doi.org/10.1007/11880561_27)\]

@@ -52,14 +52,13 @@ like a tourist either).
 
 If you want to do a day outside the city, you can go to
 [Sintra](https://www.wikiwand.com/en/Sintra). That is the typical day-trip from
-Lisbon. I personally prefer Évora as Sintra comes across to me as too much as
-Disneyland.  You'll need to rent a car, but then you can drive to Évora, see
+Lisbon. I personally prefer Évora as Sintra comes across to me as too much like Disneyland.  You'll need to rent a car, but then you can drive to Évora, see
 the city, including the [Capela dos
 Ossos](https://en.wikipedia.org/wiki/Capela_dos_Ossos), eat at some of the nice
 restaurants (you can't really get decent traditional Portuguese food in Lisbon
 anymore, it's either not great or too modern [which is fine, but if you want to
 try the more traditional stuff, get outside the city]). Then the whole region
-is a wine region , so you can drive around, see the vineyards, the small towns,
+is a wine region, so you can drive around, see the vineyards, the small towns,
 &c. It's a lovely part of Europe. I recommend you take the highway from Lisbon
 to Évora without stopping on the way there and, then, if you feel like it you
 can drive back through the smaller roads. If you have more time, and want to

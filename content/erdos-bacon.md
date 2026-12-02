@@ -1,26 +1,26 @@
 ---
-title: My Erdös-Bacon Number
+title: My Erdős-Bacon Number
 categories: about-me
 ---
 
-My Erdös-Bacon number is **7**.
+My Erdős-Bacon number is **7**.
 
-## Erdös Number
+## Erdős Number
 
-My Erdös Number is **4**. The links are:
+My Erdős Number is **4**. The links are:
 
 1.  Luis Pedro Coelho → Robert F. Murphy \[Prof. Murphy was my PhD
     advisor and we have [several papers together](/publications)\]
-2.  Robert F. Murphy → Ziv Bar Joseph
+2.  Robert F. Murphy → Ziv Bar-Joseph
     \[[MR2860072](https://www.ams.org/mathscinet-getitem?mr=2860072)\]
-3.  Ziv Bar Joseph → Noga Alon
+3.  Ziv Bar-Joseph → Noga Alon
     \[[MR2779292](https://www.ams.org/mathscinet-getitem?mr=2779292)\]
-4.  Noga Alon → Paul Erdös
+4.  Noga Alon → Paul Erdős
     \[[MR818591](https://www.ams.org/mathscinet-getitem?mr=818591)\]
 
 I used the [AMS Collaboration links
 tool](https://www.ams.org/mathscinet/collaborationDistance.html), but
-inputting my name directly led to a longer link.
+inputting my name directly led to a longer chain.
 
 ## Bacon Number
 

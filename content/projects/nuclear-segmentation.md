@@ -28,7 +28,7 @@ was imaged.
 
 A model based method developed by B. Roysam's group ([Lin et al.,
 2003](https://www.ncbi.nlm.nih.gov/pubmed/14566936)) was the best of the
-methods we evaluated at the time. In the meanwhile, however, other groups have
+methods we evaluated at the time. In the meantime, however, other groups have
 reported better results on our dataset ([list of citations at Google
 Scholar](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=738266029844352763)).
 
