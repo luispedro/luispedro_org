@@ -148,6 +148,8 @@ profile](https://scholar.google.com/citations?user=qTYua0cAAAAJ&hl=en))
 
 ## 2026
 
+**Nov 30** Our preprint [Lipidomics Explorer: membrane lipid profiles of cancerous and non-cancerous human cell models to support drug discovery and modelling](https://doi.org/10.64898/2026.11.27.769600) is posted on bioRxiv.
+
 **Nov 25** Our paper [A long-read metagenomic catalog of near-finished bacterial genomes from Shanghai pet dogs captures gut microbial diversity across geographically distinct cohorts](https://doi.org/10.1186/s13059-026-04360-z) is published in *Genome Biology*.
 
 **Oct 8-11** [Progress Conference 2026](https://rootsofprogress.org/conference/) in Berkeley, CA, USA

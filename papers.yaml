@@ -2389,3 +2389,19 @@
   Year: 2026
   Date: '2026-11-25'
   isFirstLast: true
+- Title: 'Lipidomics Explorer: membrane lipid profiles of cancerous and non-cancerous
+    human cell models to support drug discovery and modelling'
+  Authors:
+  - Aurelie Benfield
+  - Gregoire J.-B. Philippe
+  - Reuben Young
+  - Ferran Nadal-Bufi
+  - Rangika Perera
+  - Luis Pedro Coelho
+  - Stephen J Blanksby
+  - Sonia Troeira Henriques
+  Journal: bioRxiv (PREPRINT)
+  Doi: 10.64898/2026.11.27.769600
+  Year: 2026
+  Date: '2026-11-30'
+  isFirstLast: false
