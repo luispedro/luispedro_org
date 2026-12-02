@@ -51,7 +51,7 @@ comparison of algorithms* by Luis Pedro Coelho, Aabid Shariff, and Robert F.
 Murphy
 
 Digital Object Identifier:
-[10.1109/ISBI.2009.5193098](https://dx.doi.org/10.1109/ISBI.2009.5193098)
+[10.1109/ISBI.2009.5193098](https://doi.org/10.1109/ISBI.2009.5193098)
 
 Open access [PubMed Central
 version](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901896/).

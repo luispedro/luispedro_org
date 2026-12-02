@@ -42,4 +42,4 @@ you should follow the references.
 2.  Aabid Shariff, Joshua Kangas, **Luis Pedro Coelho**, Shannon Quinn,
     and Robert F. Murphy; *Automated Image Analysis for High Content
     Screening and Analysis*, Journal of Biomolecular Screening (2010)
-    \[[online version](https://dx.doi.org/10.1177/1087057110370894)\]
+    \[[online version](https://doi.org/10.1177/1087057110370894)\]

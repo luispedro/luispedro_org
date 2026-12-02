@@ -24,7 +24,7 @@ image analysis and text modeling. I worked on the image analysis component,
 extending the system beyond fluorescence microscopy panels to encompass other
 types of images. The SLIF project was one of [4 finalists in the Elsevier Grand
 Challenge](https://www.elsevier.com/about/press-releases/corporate/finalists-announced-in-the-elsevier-grand-challenge)
-([Ahmed et al., 2009](https://dx.doi.org/10.1016/j.websem.2010.04.002); [Coelho
+([Ahmed et al., 2009](https://doi.org/10.1016/j.websem.2010.04.002); [Coelho
 et al., 2010](https://link.springer.com/chapter/10.1007/978-3-642-13131-8_4)).
 
 
@@ -48,7 +48,7 @@ training and testing so that algorithms were learned on the training set and
 evaluated on the testing one. This is known as cross-validation and is an
 excellent way to measure the accuracy when the task is to recognize the
 given protein. However, as I showed in ([Coelho et al.,
-2013](https://dx.doi.org/10.1093/bioinformatics/btt392)) this leads to an
+2013](https://doi.org/10.1093/bioinformatics/btt392)) this leads to an
 over-inflated measure of performance when the real task
 is to extrapolate from the patterns exhibited by known proteins to proteins of
 unknown localization. In fact, the algorithm can obtain high accuracy by learning to
@@ -73,7 +73,7 @@ R² is 93% ([Coelho et al.,
 
 As part of this body of work, I developed the [mahotas Python library for
 computer vision](https://mahotas.readthedocs.io) ([Coelho,
-2013](https://dx.doi.org/10.5334/jors.ac)). This package includes several
+2013](https://doi.org/10.5334/jors.ac)). This package includes several
 general-purpose algorithms for image processing and it has been used by others
 in bioimage analysis as well as in other domains.
 
@@ -104,7 +104,7 @@ Early on in the Bork lab, I was involved in developing the mOTUs tool
 (metagenomic OTUs), an approach for taxonomic quantification of metagenomic
 samples which extends reference based methods to be able to infer the existence
 of species for which there is no reference genome based on metagenomics data
-([Sunagawa et al., 2013](https://dx.doi.org/10.1038/nmeth.2693)).
+([Sunagawa et al., 2013](https://doi.org/10.1038/nmeth.2693)).
 
 Subsequently, as part of the Tara Oceans project, I worked on analysing the
 relationship between prokaryotic community composition and environmental

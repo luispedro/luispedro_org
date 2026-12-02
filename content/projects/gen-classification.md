@@ -4,7 +4,7 @@ title: Generalisable Subcellular Location Classification
 categories: work
 ---
 
-See the [video abstract](https://dx.doi.org/10.6084/m9.figshare.744842) for the
+See the [video abstract](https://doi.org/10.6084/m9.figshare.744842) for the
 highlights.
 
 Most of subcellular location analysis in the past has been pursued using
@@ -29,7 +29,7 @@ The paper describing this work has been published in Bioinformatics:
 > using local features* by **Luis Pedro Coelho**, Joshua D. Kangas, Armaghan
 > Naik, Elvira Osuna-Highley, Estelle Glory-Afshar, Margaret Fuhrman, Ramanuja
 > Simha, Peter B. Berget, Jonathan W. Jarvik, and Robert F. Murphy (2013).
-> Bioinformatics, [[DOI](https://dx.doi.org/10.1093/bioinformatics/btt392)]
+> Bioinformatics, [[DOI](https://doi.org/10.1093/bioinformatics/btt392)]
 > [[open access
 > version](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3753569/)]
 

@@ -21,14 +21,14 @@ This is code for reproducing results in some of my published papers:
     Estelle Glory-Afshar, Margaret Fuhrman, Ramanuja Simha, Peter B.
     Berget, Jonathan W. Jarvik, and Robert F. Murphy (2013).
     Bioinformatics,
-    \[[DOI](https://dx.doi.org/10.1093/bioinformatics/btt392)\]
+    \[[DOI](https://doi.org/10.1093/bioinformatics/btt392)\]
 3.  [Cell Nuclear
     segmentation](https://github.com/luispedro/Coelho2009_ISBI_NuclearSegmentation)
     for the paper **Luis Pedro Coelho**, Aabid Shariff, and Robert F.
     Murphy; *Nuclear segmentation in microscope cell images: A
     hand-segmented dataset and comparison of algorithms* ISBI 2009
-    \[[online version](https://dx.doi.org/10.1109/ISBI.2009.5193098)\].
+    \[[online version](https://doi.org/10.1109/ISBI.2009.5193098)\].
     Includes data.
 4.  [Dotted Suffix Trees](https://github.com/luispedro/dot-link) for the
     paper *Dotted suffix trees: a structure for approximate text indexing* by **Luis Pedro Coelho** and Arlindo L. Oliveira, SPIRE
-    2006 \[[DOI Link](https://dx.doi.org/10.1007/11880561_27)\]
+    2006 \[[DOI Link](https://doi.org/10.1007/11880561_27)\]

@@ -16,7 +16,7 @@ not, currently, have its own paper):
 
 > Coelho, L.P. 2013. Mahotas: Open source software for scriptable
 > computer vision. Journal of Open Research Software 1(1):e3, DOI:
-> <https://dx.doi.org/10.5334/jors.ac>
+> <https://doi.org/10.5334/jors.ac>
 
 This project is a spin-off of mahotas (for reasons of maintainability, I
 felt it was better to not encumber mahotas with all the IO code that

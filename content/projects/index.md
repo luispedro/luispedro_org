@@ -28,7 +28,7 @@ this new dataset and we thus employed new methods to achieve better
 results.
 
 The manuscript describing this project and its results was [published in
-*Bioinformatics*](https://dx.doi.org/10.1093/bioinformatics/btt392) in 2013.
+*Bioinformatics*](https://doi.org/10.1093/bioinformatics/btt392) in 2013.
 
 [Read more](/projects/gen-classification)
 

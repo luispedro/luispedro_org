@@ -332,7 +332,7 @@ Data Integration in the Life Sciences)
 species profiling using universal phylogenetic marker genes* in Nature
 Methods 10, 1196–1199 (2013)
 \[[Abstract](https://www.nature.com/nmeth/journal/v10/n12/abs/nmeth.2693.html)\]
-\[[DOI](https://dx.doi.org/10.1038/nmeth.2693)\]
+\[[DOI](https://doi.org/10.1038/nmeth.2693)\]
 
 **July 2013** I got a prize in the [ICSB Computational Biology Wikipedia
 Competition](https://www.ploscompbiol.org/article/info:doi/10.1371/journal.pcbi.1003242)
@@ -344,8 +344,8 @@ Python](https://www.amazon.com/Building-Machine-Learning-Systems-Python/dp/17821
 is now published
 
 **July 2013** I posted a [video
-abstract](https://dx.doi.org/10.6084/m9.figshare.744842) of my [recent
-paper](https://dx.doi.org/10.1093/bioinformatics/btt392) on [subcellular
+abstract](https://doi.org/10.6084/m9.figshare.744842) of my [recent
+paper](https://doi.org/10.1093/bioinformatics/btt392) on [subcellular
 location generalization](/projects/gen-classification)
 
 **July 2013** I have a new paper out: **Luis Pedro Coelho**, Joshua D.
@@ -353,7 +353,7 @@ Kangas, Armaghan Naik, Elvira Osuna-Highley, Estelle Glory-Afshar,
 Margaret Fuhrman, Ramanuja Simha, Peter B. Berget, Jonathan W. Jarvik,
 and Robert F. Murphy, *Determining the subcellular location of new
 proteins from microscope images using local features* in Bioinformatics,
-2013 \[[Advance Access](https://dx.doi.org/10.1093/bioinformatics/btt392)\]
+2013 \[[Advance Access](https://doi.org/10.1093/bioinformatics/btt392)\]
 
 **May 2013** I started a research blog:
 [metarabbit.wordpress.com](https://metarabbit.wordpress.com)

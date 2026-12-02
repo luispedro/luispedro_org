@@ -18,7 +18,7 @@ It started small, but now has almost all of the functionality of pymorph
 and a lot of functionality that pymorph did not have. Even for the
 functionality that is shared with pymorph, mahotas is almost always a
 better choice (mainly for the fact that [it is
-faster](https://dx.doi.org/10.5334/jors.ac)).
+faster](https://doi.org/10.5334/jors.ac)).
 
 Additionally, mahotas has functionality that pymorph never had (nor will
 have).

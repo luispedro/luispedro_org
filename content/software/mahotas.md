@@ -12,7 +12,7 @@ If you are using mahotas in a scientific publication, please cite:
 
 > Coelho, L.P. 2013. Mahotas: Open source software for scriptable
 > computer vision. Journal of Open Research Software 1(1):e3, DOI:
-> [https://dx.doi.org/10.5334/jors.ac](https://dx.doi.org/10.5334/jors.ac)
+> [https://doi.org/10.5334/jors.ac](https://doi.org/10.5334/jors.ac)
 
 # Summary
 
