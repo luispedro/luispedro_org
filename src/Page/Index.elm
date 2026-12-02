@@ -104,9 +104,7 @@ browser](https://uncommon-ground.xyz/).
 
 # Upcoming Travels & Talks
 
-## 2026
-
-**Nov 28, 2026** [Microbiology in Metro South 2026](https://www.trybooking.com/au/event/1665141) in Brisbane, Australia
+No upcoming events currently scheduled.
 
 [Email me](mailto:luis@luispedro.org) if you want to set up meetings at any of these opportunities (or to invite me for other opportunities). Past and upcoming events are also listed on the [travel page](/travel).
 
@@ -149,6 +147,8 @@ profile](https://scholar.google.com/citations?user=qTYua0cAAAAJ&hl=en))
 ## 2026
 
 **Nov 30** Our preprint [Lipidomics Explorer: membrane lipid profiles of cancerous and non-cancerous human cell models to support drug discovery and modelling](https://doi.org/10.64898/2026.11.27.769600) is posted on bioRxiv.
+
+**Nov 28** [Microbiology in Metro South 2026](https://www.trybooking.com/au/event/1665141) in Brisbane, Australia
 
 **Nov 25** Our paper [A long-read metagenomic catalog of near-finished bacterial genomes from Shanghai pet dogs captures gut microbial diversity across geographically distinct cohorts](https://doi.org/10.1186/s13059-026-04360-z) is published in *Genome Biology*.
 
