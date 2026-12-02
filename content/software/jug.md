@@ -41,51 +41,77 @@ Python 3 is supported (at least 3.3 and greater).
 ## Short Example
 
 Here is a one minute example. Save the following to a file called
-`primes.py`:
+`primes.py` (if you have installed jug, you can also obtain this example
+by running `jug demo` on the command line):
 
     from jug import TaskGenerator
-    from time import sleep
 
     @TaskGenerator
     def is_prime(n):
+        from time import sleep
+
+        # Sleep for 1 second, this runs too fast and is not a good demo
         sleep(1.)
-        for j in range(2,n-1):
+        for j in range(2, n - 1):
             if (n % j) == 0:
                 return False
         return True
 
-    primes100 = map(is_prime, list(range(2,101)))
+    @TaskGenerator
+    def count_primes(ps):
+        return sum(ps)
 
-Of course, this is only for didactical purposes, normally you would use
-a better method. Similarly, the `sleep` function is so that it does not
-run too fast.
+    @TaskGenerator
+    def write_output(n):
+        with open('output.txt', 'wt') as output:
+            output.write(f"Found {n} primes <= 100.\n")
 
-Now type `jug status primes.py` to get:
+    primes100 = []
+    for n in range(2, 101):
+        primes100.append(is_prime(n))
 
-    Task name                    Waiting       Ready    Finished     Running
-    ------------------------------------------------------------------------
-    primes.is_prime                    0          99           0           0
-    ........................................................................
-    Total:                             0          99           0           0
+    n_primes = count_primes(primes100)
+    write_output(n_primes)
+
+This is a brute-force way to find all the prime numbers up to 100. Of
+course, this is only for didactic purposes, normally you would use a
+better method. Similarly, the `sleep` function is so that it does not
+run too fast. Still, it illustrates the basic functionality of Jug for
+embarrassingly parallel problems.
+
+Type `jug status primes.py` to get:
+
+          Failed     Waiting       Ready    Complete      Active  Task name
+    -------------------------------------------------------------------------------------
+               0           1           0           0           0  primes.count_primes
+               0           0          99           0           0  primes.is_prime
+               0           1           0           0           0  primes.write_output
+    .....................................................................................
+               0           2          99           0           0  Total
 
 This tells you that you have 99 tasks called `primes.is_prime` ready to
-run. So run `jug execute primes.py &`. You can even run multiple
-instances in the background (if you have multiple cores, for example).
-After starting 4 instances and waiting a few seconds, you can check the
-status again (with `jug status primes.py`):
+run, while both other tasks are *waiting* (i.e., they need the
+`primes.is_prime` tasks to finish). So run `jug execute primes.py &`.
+You can even run multiple instances in the background (if you have
+multiple cores, for example). After starting 4 instances and waiting a
+few seconds, you can check the status again (with `jug status primes.py`):
 
-    Task name                    Waiting       Ready    Finished     Running
-    ------------------------------------------------------------------------
-    primes.is_prime                    0          63          32           4
-    ........................................................................
-    Total:                             0          63          32           4
+          Failed     Waiting       Ready    Complete      Active  Task name
+    -------------------------------------------------------------------------------------
+               0           1           0           0           0  primes.count_primes
+               0           0          63          32           4  primes.is_prime
+               0           1           0           0           0  primes.write_output
+    .....................................................................................
+               0           2          63          32           4  Total
 
-Now you have 32 tasks finished, 4 running, and 63 still ready.
-Eventually, they will all finish and you can inspect the results with
-`jug shell primes.py`. This will give you an `ipython` shell. The
-`primes100` variable is available, but it is an ugly list of
-`jug.Task` objects. To get the actual value, you call the
-`value` function:
+Now you have 32 tasks complete, 4 active (running), and 63 still ready.
+Eventually, they will all finish (including `count_primes` and
+`write_output`, which writes `Found 25 primes <= 100.` to `output.txt`)
+and you can inspect the results with `jug shell primes.py`. This
+requires `ipython` to be installed and will give you an `ipython` shell.
+The `primes100` variable is available, but it is an ugly list of
+`jug.Task` objects. To get the actual value, you call the `value`
+function:
 
     In [1]: primes100 = value(primes100)
 
@@ -94,16 +120,15 @@ Eventually, they will all finish and you can inspect the results with
 
 ## More Information
 
-Here are the [full API docs](https://jug.readthedocs.org/en/latest/),
-which include several
-[worked](https://jug.readthedocs.org/en/latest/decrypt-example.html)
-[out](https://jug.readthedocs.org/en/latest/text-example.html)
-[examples](https://jug.readthedocs.io/en/latest/text-example.html). There is
-also a *video* ([vimeo](https://vimeo.com/8972696) or
-[showmedo](https://showmedo.com/videotutorials/video?name=9750000;fromSeriesID=975)),
-and a [presentation](/files/jug-decrypt-presentation.pdf).
+Here are the [full API docs](https://jug.readthedocs.io/en/latest/),
+which include several worked-out examples:
+[decrypting a password](https://jug.readthedocs.io/en/latest/decrypt-example.html),
+[processing text](https://jug.readthedocs.io/en/latest/text-example.html),
+and [segmenting images](https://jug.readthedocs.io/en/latest/segmentation-example.html).
+There is also a *video* ([vimeo](https://vimeo.com/8972696)) and a
+[presentation](/files/jug-decrypt-presentation.pdf).
 
-*Mailing List*: <https://groups.google.com/group/jug-users>
+*Mailing List*: <https://groups.google.com/g/jug-users>
 
 ## Where can I get this?
 
