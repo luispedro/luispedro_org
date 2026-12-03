@@ -51,6 +51,16 @@ Every entry **must** carry a `Date` (`'YYYY-MM-DD'`, quoted) alongside `Year`; t
 - `src/Shared.elm` — Site-wide layout (navbar, Bootstrap CDN, analytics).
 - `src/Publications.elm` — YAML decoder and HTML rendering for publications.
 
+### Résumé page and its charts
+
+`content/resume.md` is a one-page summary of the CV PDF (`public/vita.pdf`, built in `../vita`). Its two charts, `public/images/citations-h-index.svg` and `talks-by-year.svg`, are made in `../vita` alongside the CV's own figures (`citations.py`, and `make-talks-summary.py --style figure`) and copied here unchanged:
+
+```bash
+cp ../vita/citations-h-index.svg ../vita/talks-by-year.svg public/images/
+```
+
+The headline numbers in `resume.md` (citations, h-index, talks, countries) are copied by hand from what those scripts print (`make-talks-summary.py --stats` for the talks). Update them, and the charts, when the citation counts or talks change.
+
 ### Content vs. front-page travel section
 
 There are **two** travel-related files that must be kept in sync:
